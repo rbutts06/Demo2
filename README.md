@@ -2,6 +2,22 @@
 
 A Halloween themed drawing program with undo and redo. Allows for custom pens (adjusting thickness and color) and includes Halloween stickers.
 
+[Try it here](https://rbutts06.github.io/Demo2/)
+
+## How to run:
+
+Clone the respository to your computer
+Install Deno and run these commands in project directory:
+```bash
+deno task setup
+deno task dev
+```
+The app should open in a tab on your default browser. If not, copy the ip given in console into a new tab.
+Subsequent runs only require 
+```bash 
+deno task dev
+ ```
+
 ## Credits
 
 Ray Butts and Jade Gardner
